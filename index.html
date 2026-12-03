@@ -239,6 +239,20 @@
           </div>
         </div></div></div><div class="seccion-persona" data-persona="Abastecedora"><h2 onclick="toggleAcordeon(this)">👤 Abastecedora (7)</h2><div class="contenido-persona">
         <div class="card-wrapper">
+          <div class="card card completada" data-id="emxhcHhxQ3YxX1VRQS1MYw" data-completada="true">
+            <div class="titulo">⚠️Oferta de chícharos en el archivador <span class="badge-revisar">PENDIENTE CONFIRMAR</span></div>
+            <div class="fecha">📅 Vence: 01 Dic 2026</div>
+            <div class="notas">📌 Pagar el día primero de diciembre. <br><br>Abastecedora </div>
+          </div>
+          <div class="confirm-overlay" id="overlay-emxhcHhxQ3YxX1VRQS1MYw">
+            <span class="confirm-texto">¿Marcar como completada?</span>
+            <div class="confirm-acciones">
+              <button class="btn-action btn-si" onclick="ejecutarCompletar('emxhcHhxQ3YxX1VRQS1MYw')">Sí, confirmar</button>
+              <button class="btn-action btn-no" onclick="cancelarCompletar('emxhcHhxQ3YxX1VRQS1MYw')">Deshacer</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-wrapper">
           <div class="card card completada" data-id="NXM4YWRJNkRHbFBkTDVMUQ" data-completada="true">
             <div class="titulo">⚠️Pagar camión de bombero <span class="badge-revisar">PENDIENTE CONFIRMAR</span></div>
             <div class="fecha">📅 Vence: 02 Dic 2026 <span class="badge-hoy">¡HOY!</span></div>
@@ -295,20 +309,6 @@
           </div>
         </div>
         <div class="card-wrapper">
-          <div class="card card vencida" data-id="emxhcHhxQ3YxX1VRQS1MYw" data-completada="false">
-            <div class="titulo">⚠️Oferta de chícharos en el archivador</div>
-            <div class="fecha">📅 Vence: 01 Dic 2026</div>
-            <div class="notas">📌 Pagar el día primero de diciembre. <br><br>Abastecedora </div>
-          </div>
-          <div class="confirm-overlay" id="overlay-emxhcHhxQ3YxX1VRQS1MYw">
-            <span class="confirm-texto">¿Marcar como completada?</span>
-            <div class="confirm-acciones">
-              <button class="btn-action btn-si" onclick="ejecutarCompletar('emxhcHhxQ3YxX1VRQS1MYw')">Sí, confirmar</button>
-              <button class="btn-action btn-no" onclick="cancelarCompletar('emxhcHhxQ3YxX1VRQS1MYw')">Deshacer</button>
-            </div>
-          </div>
-        </div>
-        <div class="card-wrapper">
           <div class="card card vencida" data-id="Y3FFOWRHWHlSRFhTTXRrZg" data-completada="false">
             <div class="titulo">⚠️Reclamación de los 4 centavos de cárnico</div>
             <div class="fecha">📅 Vence: 26 Nov 2026</div>
@@ -336,7 +336,7 @@
             </div>
           </div>
         </div></div></div>
-  <div class="footer">🔄 Última actualización: 02 dic a las 19:03</div>
+  <div class="footer">🔄 Última actualización: 02 dic a las 19:04</div>
 
   <script>
     const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyPBrCQf5s8r9YisXc5wLMG7bLtyFph8Hg5Z2wPpv8vcScrkjmrsP7_8ej4gZuIUvg3UQ/exec';
