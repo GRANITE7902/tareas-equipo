@@ -55,7 +55,21 @@
   <div class="instruccion">👉 En móvil: desliza a la derecha. En PC: haz doble clic para marcar.</div>
   
   <div class="filtros">
-    <button onclick="filtrar('todos')" class="active">Ver Todos</button><button onclick="filtrar('Iraida')">Iraida (2)</button><button onclick="filtrar('Josefina')">Josefina (1)</button><button onclick="filtrar('Luisa')">Luisa (1)</button><button onclick="filtrar('Mairelis')">Mairelis (2)</button><button onclick="filtrar('Martica')">Martica (2)</button><button onclick="filtrar('Melliza')">Melliza (3)</button><button onclick="filtrar('Yamile')">Yamile (6)</button><button onclick="filtrar('Yamilka')">Yamilka (1)</button><button onclick="filtrar('Abastecedora')">Abastecedora (5)</button></div><div class="seccion-persona" data-persona="Iraida"><h2 onclick="toggleAcordeon(this)">👤 Iraida (2)</h2><div class="contenido-persona">
+    <button onclick="filtrar('todos')" class="active">Ver Todos</button><button onclick="filtrar('Iraida')">Iraida (3)</button><button onclick="filtrar('Josefina')">Josefina (1)</button><button onclick="filtrar('Luisa')">Luisa (1)</button><button onclick="filtrar('Mairelis')">Mairelis (2)</button><button onclick="filtrar('Martica')">Martica (2)</button><button onclick="filtrar('Melliza')">Melliza (3)</button><button onclick="filtrar('Yamile')">Yamile (8)</button><button onclick="filtrar('Yamilka')">Yamilka (1)</button><button onclick="filtrar('Abastecedora')">Abastecedora (5)</button></div><div class="seccion-persona" data-persona="Iraida"><h2 onclick="toggleAcordeon(this)">👤 Iraida (3)</h2><div class="contenido-persona">
+        <div class="card-wrapper">
+          <div class="card card hoy" data-id="NzFMckxBN21sdG1zU3EwYg" data-completada="false">
+            <div class="titulo">Pagar ka masas carnica a iraida</div>
+            <div class="fecha">📅 Vence: 21 Dic 2026 <span class="badge-hoy">¡HOY!</span></div>
+            
+          </div>
+          <div class="confirm-overlay" id="overlay-NzFMckxBN21sdG1zU3EwYg">
+            <span class="confirm-texto">¿Marcar como completada?</span>
+            <div class="confirm-acciones">
+              <button class="btn-action btn-si" onclick="ejecutarCompletar('NzFMckxBN21sdG1zU3EwYg')">Sí, confirmar</button>
+              <button class="btn-action btn-no" onclick="cancelarCompletar('NzFMckxBN21sdG1zU3EwYg')">Deshacer</button>
+            </div>
+          </div>
+        </div>
         <div class="card-wrapper">
           <div class="card card vencida" data-id="M3h3TF9veEE2a2lqZ2NjZQ" data-completada="false">
             <div class="titulo">⚠️Sacar Hojas de diciembre</div>
@@ -209,7 +223,35 @@
               <button class="btn-action btn-no" onclick="cancelarCompletar('LUdIZldfU2NrZ3JMM0ZEZQ')">Deshacer</button>
             </div>
           </div>
-        </div></div></div><div class="seccion-persona" data-persona="Yamile"><h2 onclick="toggleAcordeon(this)">👤 Yamile (6)</h2><div class="contenido-persona">
+        </div></div></div><div class="seccion-persona" data-persona="Yamile"><h2 onclick="toggleAcordeon(this)">👤 Yamile (8)</h2><div class="contenido-persona">
+        <div class="card-wrapper">
+          <div class="card card hoy" data-id="MTlhZFdiRksxcXBjbTA2RA" data-completada="false">
+            <div class="titulo">La modificativa 3 de aseguramiento está en el correo</div>
+            <div class="fecha">📅 Vence: 21 Dic 2026 <span class="badge-hoy">¡HOY!</span></div>
+            <div class="notas">Yamile</div>
+          </div>
+          <div class="confirm-overlay" id="overlay-MTlhZFdiRksxcXBjbTA2RA">
+            <span class="confirm-texto">¿Marcar como completada?</span>
+            <div class="confirm-acciones">
+              <button class="btn-action btn-si" onclick="ejecutarCompletar('MTlhZFdiRksxcXBjbTA2RA')">Sí, confirmar</button>
+              <button class="btn-action btn-no" onclick="cancelarCompletar('MTlhZFdiRksxcXBjbTA2RA')">Deshacer</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-wrapper">
+          <div class="card card" data-id="ZVdVVzZBOTUwNlhpMk1sMw" data-completada="false">
+            <div class="titulo">⚠️⚠️</div>
+            <div class="fecha">📅 Vence: 25 Dic 2026</div>
+            <div class="notas">Que Yamilka entregue el inventario de casino firmado<br><br>Que Yamile compruebe el listado impreso contra el módulo eTES </div>
+          </div>
+          <div class="confirm-overlay" id="overlay-ZVdVVzZBOTUwNlhpMk1sMw">
+            <span class="confirm-texto">¿Marcar como completada?</span>
+            <div class="confirm-acciones">
+              <button class="btn-action btn-si" onclick="ejecutarCompletar('ZVdVVzZBOTUwNlhpMk1sMw')">Sí, confirmar</button>
+              <button class="btn-action btn-no" onclick="cancelarCompletar('ZVdVVzZBOTUwNlhpMk1sMw')">Deshacer</button>
+            </div>
+          </div>
+        </div>
         <div class="card-wrapper">
           <div class="card card vencida" data-id="Vl9pbmw4eTNILUtTU0xnNA" data-completada="false">
             <div class="titulo">⚠️La factura que está en la 334 de Santa Cruz</div>
@@ -295,16 +337,16 @@
           </div>
         </div></div></div><div class="seccion-persona" data-persona="Yamilka"><h2 onclick="toggleAcordeon(this)">👤 Yamilka (1)</h2><div class="contenido-persona">
         <div class="card-wrapper">
-          <div class="card card vencida" data-id="WXptZVdNQ0c5aF9yWjVoZg" data-completada="false">
-            <div class="titulo">🖨️ Exportar y configurar el listado de AFT por áreas del Casino para imprimir</div>
-            <div class="fecha">📅 Vence: 11 Dic 2026</div>
-            <div class="notas">Yamilka<br><br></div>
+          <div class="card card" data-id="ZVdVVzZBOTUwNlhpMk1sMw" data-completada="false">
+            <div class="titulo">⚠️⚠️</div>
+            <div class="fecha">📅 Vence: 25 Dic 2026</div>
+            <div class="notas">Que Yamilka entregue el inventario de casino firmado<br><br>Que Yamile compruebe el listado impreso contra el módulo eTES </div>
           </div>
-          <div class="confirm-overlay" id="overlay-WXptZVdNQ0c5aF9yWjVoZg">
+          <div class="confirm-overlay" id="overlay-ZVdVVzZBOTUwNlhpMk1sMw">
             <span class="confirm-texto">¿Marcar como completada?</span>
             <div class="confirm-acciones">
-              <button class="btn-action btn-si" onclick="ejecutarCompletar('WXptZVdNQ0c5aF9yWjVoZg')">Sí, confirmar</button>
-              <button class="btn-action btn-no" onclick="cancelarCompletar('WXptZVdNQ0c5aF9yWjVoZg')">Deshacer</button>
+              <button class="btn-action btn-si" onclick="ejecutarCompletar('ZVdVVzZBOTUwNlhpMk1sMw')">Sí, confirmar</button>
+              <button class="btn-action btn-no" onclick="cancelarCompletar('ZVdVVzZBOTUwNlhpMk1sMw')">Deshacer</button>
             </div>
           </div>
         </div></div></div><div class="seccion-persona" data-persona="Abastecedora"><h2 onclick="toggleAcordeon(this)">👤 Abastecedora (5)</h2><div class="contenido-persona">
@@ -378,7 +420,7 @@
             </div>
           </div>
         </div></div></div>
-  <div class="footer">🔄 Última actualización: 21 dic a las 09:37</div>
+  <div class="footer">🔄 Última actualización: 21 dic a las 09:38</div>
 
   <script>
     const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyPBrCQf5s8r9YisXc5wLMG7bLtyFph8Hg5Z2wPpv8vcScrkjmrsP7_8ej4gZuIUvg3UQ/exec';
