@@ -421,6 +421,20 @@
           </div>
         </div></div></div><div class="seccion-persona" data-persona="Abastecedora"><h2 onclick="toggleAcordeon(this)">👤 Abastecedora (6)</h2><div class="contenido-persona">
         <div class="card-wrapper">
+          <div class="card card completada" data-id="dU4tejVmMU0ydzlJZ0pFUw" data-completada="true">
+            <div class="titulo">⚠️Ver pago anticipado de las tunas <span class="badge-revisar">PENDIENTE CONFIRMAR</span></div>
+            <div class="fecha">📅 Vence: 21 Dic 2026</div>
+            <div class="notas">📌  ver si ya tiene entrada la factura que se pagó anticipada de las tunas. <br><br>Abastecedora </div>
+          </div>
+          <div class="confirm-overlay" id="overlay-dU4tejVmMU0ydzlJZ0pFUw">
+            <span class="confirm-texto">¿Marcar como completada?</span>
+            <div class="confirm-acciones">
+              <button class="btn-action btn-si" onclick="ejecutarCompletar('dU4tejVmMU0ydzlJZ0pFUw')">Sí, confirmar</button>
+              <button class="btn-action btn-no" onclick="cancelarCompletar('dU4tejVmMU0ydzlJZ0pFUw')">Deshacer</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-wrapper">
           <div class="card card hoy" data-id="Y1FsWHJlTU1NdEgyMHRydA" data-completada="false">
             <div class="titulo">⚠️⚠️Completar facturas de</div>
             <div class="fecha">📅 Vence: 23 Dic 2026 <span class="badge-hoy">¡HOY!</span></div>
@@ -431,20 +445,6 @@
             <div class="confirm-acciones">
               <button class="btn-action btn-si" onclick="ejecutarCompletar('Y1FsWHJlTU1NdEgyMHRydA')">Sí, confirmar</button>
               <button class="btn-action btn-no" onclick="cancelarCompletar('Y1FsWHJlTU1NdEgyMHRydA')">Deshacer</button>
-            </div>
-          </div>
-        </div>
-        <div class="card-wrapper">
-          <div class="card card vencida" data-id="dU4tejVmMU0ydzlJZ0pFUw" data-completada="false">
-            <div class="titulo">⚠️Ver pago anticipado de las tunas</div>
-            <div class="fecha">📅 Vence: 21 Dic 2026</div>
-            <div class="notas">📌  ver si ya tiene entrada la factura que se pagó anticipada de las tunas. <br><br>Abastecedora </div>
-          </div>
-          <div class="confirm-overlay" id="overlay-dU4tejVmMU0ydzlJZ0pFUw">
-            <span class="confirm-texto">¿Marcar como completada?</span>
-            <div class="confirm-acciones">
-              <button class="btn-action btn-si" onclick="ejecutarCompletar('dU4tejVmMU0ydzlJZ0pFUw')">Sí, confirmar</button>
-              <button class="btn-action btn-no" onclick="cancelarCompletar('dU4tejVmMU0ydzlJZ0pFUw')">Deshacer</button>
             </div>
           </div>
         </div>
@@ -504,7 +504,7 @@
             </div>
           </div>
         </div></div></div>
-  <div class="footer">🔄 Última actualización: 23 dic a las 07:50</div>
+  <div class="footer">🔄 Última actualización: 23 dic a las 07:52</div>
 
   <script>
     const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyPBrCQf5s8r9YisXc5wLMG7bLtyFph8Hg5Z2wPpv8vcScrkjmrsP7_8ej4gZuIUvg3UQ/exec';
