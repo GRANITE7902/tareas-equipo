@@ -55,7 +55,7 @@
   <div class="instruccion">👉 En móvil: desliza a la derecha. En PC: haz doble clic para marcar.</div>
   
   <div class="filtros">
-    <button onclick="filtrar('todos')" class="active">Ver Todos</button><button onclick="filtrar('Iraida')">Iraida (2)</button><button onclick="filtrar('Josefina')">Josefina (2)</button><button onclick="filtrar('Luisa')">Luisa (1)</button><button onclick="filtrar('Mairelis')">Mairelis (2)</button><button onclick="filtrar('Martica')">Martica (2)</button><button onclick="filtrar('Melliza')">Melliza (5)</button><button onclick="filtrar('Yamile')">Yamile (9)</button><button onclick="filtrar('Yamilka')">Yamilka (1)</button><button onclick="filtrar('Abastecedora')">Abastecedora (4)</button></div><div class="seccion-persona" data-persona="Iraida"><h2 onclick="toggleAcordeon(this)">👤 Iraida (2)</h2><div class="contenido-persona">
+    <button onclick="filtrar('todos')" class="active">Ver Todos</button><button onclick="filtrar('Iraida')">Iraida (2)</button><button onclick="filtrar('Josefina')">Josefina (2)</button><button onclick="filtrar('Luisa')">Luisa (1)</button><button onclick="filtrar('Mairelis')">Mairelis (3)</button><button onclick="filtrar('Martica')">Martica (2)</button><button onclick="filtrar('Melliza')">Melliza (5)</button><button onclick="filtrar('Yamile')">Yamile (10)</button><button onclick="filtrar('Yamilka')">Yamilka (1)</button><button onclick="filtrar('Abastecedora')">Abastecedora (4)</button></div><div class="seccion-persona" data-persona="Iraida"><h2 onclick="toggleAcordeon(this)">👤 Iraida (2)</h2><div class="contenido-persona">
         <div class="card-wrapper">
           <div class="card card vencida" data-id="M3h3TF9veEE2a2lqZ2NjZQ" data-completada="false">
             <div class="titulo">⚠️Sacar Hojas de diciembre</div>
@@ -125,7 +125,21 @@
               <button class="btn-action btn-no" onclick="cancelarCompletar('TGpTMjFNWmpuRHVFanFtVg')">Deshacer</button>
             </div>
           </div>
-        </div></div></div><div class="seccion-persona" data-persona="Mairelis"><h2 onclick="toggleAcordeon(this)">👤 Mairelis (2)</h2><div class="contenido-persona">
+        </div></div></div><div class="seccion-persona" data-persona="Mairelis"><h2 onclick="toggleAcordeon(this)">👤 Mairelis (3)</h2><div class="contenido-persona">
+        <div class="card-wrapper">
+          <div class="card card" data-id="N3JLNXZweDJFakR5LUFycw" data-completada="false">
+            <div class="titulo">⚠️ Propuesta de Mairelis de que traigan las actas de responsabilidad de AFT</div>
+            <div class="fecha">📅 Vence: 11 Ene 2027</div>
+            <div class="notas">📌 Delegar esto<br>📌 Que hagan propuesta de que municipios serán <br>📌Hacer cronograma</div>
+          </div>
+          <div class="confirm-overlay" id="overlay-N3JLNXZweDJFakR5LUFycw">
+            <span class="confirm-texto">¿Marcar como completada?</span>
+            <div class="confirm-acciones">
+              <button class="btn-action btn-si" onclick="ejecutarCompletar('N3JLNXZweDJFakR5LUFycw')">Sí, confirmar</button>
+              <button class="btn-action btn-no" onclick="cancelarCompletar('N3JLNXZweDJFakR5LUFycw')">Deshacer</button>
+            </div>
+          </div>
+        </div>
         <div class="card-wrapper">
           <div class="card card hoy" data-id="TGpTMjFNWmpuRHVFanFtVg" data-completada="false">
             <div class="titulo">💲Partida 41</div>
@@ -251,7 +265,21 @@
               <button class="btn-action btn-no" onclick="cancelarCompletar('LUdIZldfU2NrZ3JMM0ZEZQ')">Deshacer</button>
             </div>
           </div>
-        </div></div></div><div class="seccion-persona" data-persona="Yamile"><h2 onclick="toggleAcordeon(this)">👤 Yamile (9)</h2><div class="contenido-persona">
+        </div></div></div><div class="seccion-persona" data-persona="Yamile"><h2 onclick="toggleAcordeon(this)">👤 Yamile (10)</h2><div class="contenido-persona">
+        <div class="card-wrapper">
+          <div class="card card" data-id="OWpQbGNVX0R1VkRPQ2ZKeg" data-completada="false">
+            <div class="titulo">⚠️Ver si infraestructura está entregando el certifico de los débitos directos.</div>
+            <div class="fecha">📅 Vence: 30 Dic 2026</div>
+            <div class="notas">📌 Yamile oriéntale eso a María</div>
+          </div>
+          <div class="confirm-overlay" id="overlay-OWpQbGNVX0R1VkRPQ2ZKeg">
+            <span class="confirm-texto">¿Marcar como completada?</span>
+            <div class="confirm-acciones">
+              <button class="btn-action btn-si" onclick="ejecutarCompletar('OWpQbGNVX0R1VkRPQ2ZKeg')">Sí, confirmar</button>
+              <button class="btn-action btn-no" onclick="cancelarCompletar('OWpQbGNVX0R1VkRPQ2ZKeg')">Deshacer</button>
+            </div>
+          </div>
+        </div>
         <div class="card-wrapper">
           <div class="card card vencida" data-id="WEpydDN4Nkt2WnNOc2VwOA" data-completada="false">
             <div class="titulo">⚠️⚠️Alerta de activo fijo baja definitiva en Nuevitas.</div>
@@ -448,7 +476,7 @@
             </div>
           </div>
         </div></div></div>
-  <div class="footer">🔄 Última actualización: 27 dic a las 00:45</div>
+  <div class="footer">🔄 Última actualización: 27 dic a las 00:46</div>
 
   <script>
     const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyPBrCQf5s8r9YisXc5wLMG7bLtyFph8Hg5Z2wPpv8vcScrkjmrsP7_8ej4gZuIUvg3UQ/exec';
